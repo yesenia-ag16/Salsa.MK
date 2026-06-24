@@ -235,16 +235,16 @@ strong {
 }
 
 
-@media (min-width: 768px) {
+/* @media (max-width: 768px) { */
   /*---------nav----------*/
-  .nav{
+  /* .nav{
     align-content: space-around;
   }
   .nav p{
     margin-top: 30%;
-  }
+  } */
   /*-------hero--------*/
-  .hero p{
+  /* .hero p{
     width: 30%;
   }
 
@@ -255,9 +255,9 @@ strong {
   }
   .texto{
     color: #16fa01;
-  }
+  } */
   /*---------contenedor-------*/
-    .principal {
+    /* .principal {
         grid-template-columns: 1fr;
         gap: 1rem;
      }
@@ -274,7 +274,7 @@ strong {
         width: 100%;
         min-height: 70rem;
     }
-}
+} */
 @media (max-width: 480px) {
   /*---------nav--------*/
   .nav{
@@ -327,11 +327,9 @@ strong {
   }
 
   /*---------grid-------*/
-  .principal {
-    grid-template-columns: 1fr; 
-    gap: 1rem;
-    margin: 0;
-  }
+  .principal{
+        grid-template-columns:1fr;
+    }
 
   .principal img {
     width: 100%;
