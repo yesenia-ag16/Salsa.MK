@@ -458,11 +458,10 @@ strong {
   }
 
   /*--------carrusel------*/
-  .car1 img, .car2 img, .car3 img {
-    width: 6rem;              
+  .car1 img {
+    width: 11rem;              
     margin-right: 1rem;
   }
-
   .TextoCentro p, .texto p {
     font-size: 1.2rem;
     padding: 0 1rem;
@@ -531,6 +530,12 @@ body::before{
     background-repeat: no-repeat;
     opacity: 0.3;  
     z-index: -1; */
+}
+.logoF img{
+  width: 45%;
+}
+#fundadores a{
+  width: 50%;
 }
 .Ntitulo{
 text-align: center;
